@@ -1,6 +1,6 @@
 ---
 name: term-sharpener
-description: Turns a vague request into a prompt written in the vocabulary of the field it belongs to (SEO, UI, video and camera, 3D, automation, marketing). Each technical term comes with a short plain-language gloss in the user's language. If the request could mean several different fixes, it first offers 2-3 named options. Use it when someone gives a fuzzy brief or complaint ("make it more cinematic", "the site doesn't show up on Google", "the workflow keeps getting stuck", "it looks AI-made"), asks to "sharpen", "add the right terms to" or "make this prompt more professional", or before you write a prompt for another tool or model.
+description: Turns a vague request into a prompt written in the vocabulary of the field it belongs to (SEO, UI, video and camera, 3D, automation, marketing, audio, writing, data, photography). Each technical term comes with a short plain-language gloss in the user's language. If the request could mean several different fixes, it first offers 2-3 named options. Use it when someone gives a fuzzy brief or complaint ("make it more cinematic", "the site doesn't show up on Google", "the workflow keeps getting stuck", "it looks AI-made"), asks to "sharpen", "add the right terms to" or "make this prompt more professional", or before you write a prompt for another tool or model.
 ---
 
 # Term Sharpener
@@ -9,8 +9,9 @@ People who don't know a field describe the symptom: "it looks cheap", "nobody cl
 
 ## Steps
 
-1. **Find the field.** Match the request to one or more glossaries in `glossaries/`: `seo.md`, `ui.md`, `video-camera.md`, `3d.md`, `automation.md`, `marketing.md`. If none fit, use your own knowledge of the field and say that no glossary covered it.
-2. **Read the glossary.** Start with its "Symptom → terms" table. Take terms from the glossary first. Only add a term from outside it if you are confident it is standard in that field.
+1. **Find the field.** Match the request to one or more glossaries in `glossaries/`: `seo.md`, `ui.md`, `video-camera.md`, `3d.md`, `automation.md`, `marketing.md`, `audio.md`, `writing.md`, `data.md`, `photography.md`. If none fit, use your own knowledge of the field and say that no glossary covered it.
+2. **Read the glossary.** Start with its "Symptom → terms" table. Take terms from the glossary first. Only add a term from outside it if you are confident it is standard in that field. Glossary lines carry a ready Turkish gloss after `tr:`; use it for Turkish speakers instead of translating the English one.
+   - **Personal glossary:** if `~/.claude/term-sharpener/glossary.md` exists, read it too. It may hold the user's own terms, or a path to their main glossary file. Personal terms and glosses come first, because they are the words this user already knows.
 3. **Decide: ask, or diagnose inside the prompt.**
    - **Ask** when the possible causes lead to different *goals* and only the user knows which one they mean. Taste and intent are like that: "more cinematic" can mean light, depth or color, and only the user can say which. Group the candidate terms into 2-3 options, one option per distinct fix (terms that fix the same thing go in one option). Name each option with its term(s) and the gloss inline, and say in one line what would be true if it is that one. Mark the option you would check first and why. Then stop and wait.
    - **Diagnose inside the prompt** when the causes differ but the goal is the same and the cause can be found by inspection. "The workflow sends some emails twice" is one example: the goal is always "exactly once", and the run history shows whether it is a **retry** or a double **trigger**. Make finding the cause the prompt's first step.
@@ -39,8 +40,10 @@ People who don't know a field describe the symptom: "it looks cheap", "nobody cl
 Users extend the glossaries by adding lines to the right file:
 
 ```
-- **term** · short gloss · symptom it fixes
+- **term** · English gloss · tr: Turkish gloss · symptom it fixes
 ```
+
+The `tr:` part is optional; add another language the same way (`de: ...`).
 
 Add a row to the file's "Symptom → terms" table when a new everyday complaint maps to terms. Don't add a term that is already in the same file. The same term may appear in two fields when it means something there. Make a new file in `glossaries/` for a new field and list it in step 1.
 

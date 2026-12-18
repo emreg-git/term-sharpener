@@ -1,0 +1,435 @@
+{
+  "model": "sonnet",
+  "summary": {
+    "skill": {
+      "cases": 26,
+      "pass": 22,
+      "mode_ok": 22,
+      "mean_coverage": 0.96
+    },
+    "baseline": {
+      "cases": 26,
+      "pass": 8,
+      "mode_ok": 10,
+      "mean_coverage": 0.81
+    }
+  },
+  "results": [
+    {
+      "id": "seo-not-on-google",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "seo-not-on-google",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 0.67,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "seo-no-clicks-tr",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "seo-no-clicks-tr",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "seo-local",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "seo-local",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "ui-cramped-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "ui-cramped-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 0.67,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "ui-hard-to-tap",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "ui-hard-to-tap",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "ui-ai-look",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "ui-ai-look",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "video-cinematic-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "video-cinematic-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 0.67,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "video-colors-mismatch",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "video-colors-mismatch",
+      "mode": "other",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "video-tiktok-text",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "video-tiktok-text",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "3d-fake-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "3d-fake-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 0.67,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "3d-floating",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "3d-floating",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "3d-texture-slides",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "3d-texture-slides",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "auto-stuck-tr",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "auto-stuck-tr",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 0.33,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "auto-duplicates-tr",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "auto-duplicates-tr",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 0.67,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "auto-rate-limit",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "auto-rate-limit",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "mkt-no-follow-tr",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "mkt-no-follow-tr",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 0.67,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "mkt-nobody-buys",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "mkt-nobody-buys",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 0.67,
+      "pass": true,
+      "arm": "baseline"
+    },
+    {
+      "id": "mkt-no-site",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "mkt-no-site",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 0.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "audio-popping-tr",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "audio-popping-tr",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "audio-music-loud",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "audio-music-loud",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "writing-sounds-ai-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "writing-sounds-ai-tr",
+      "mode": "options",
+      "mode_ok": true,
+      "coverage": 0.33,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "writing-boring-intro",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "skill"
+    },
+    {
+      "id": "writing-boring-intro",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "data-avg-misleading",
+      "mode": "prompt",
+      "mode_ok": true,
+      "coverage": 1.0,
+      "pass": true,
+      "arm": "skill"
+    },
+    {
+      "id": "data-avg-misleading",
+      "mode": "other",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "data-which-better-tr",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 0.0,
+      "pass": false,
+      "arm": "skill"
+    },
+    {
+      "id": "data-which-better-tr",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 0.67,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "photo-dark-faces",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "skill"
+    },
+    {
+      "id": "photo-dark-faces",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    },
+    {
+      "id": "photo-warm-tr",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "skill"
+    },
+    {
+      "id": "photo-warm-tr",
+      "mode": "options",
+      "mode_ok": false,
+      "coverage": 1.0,
+      "pass": false,
+      "arm": "baseline"
+    }
+  ]
+}

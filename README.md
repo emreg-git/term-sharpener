@@ -29,32 +29,74 @@ Glosses follow your language. Ask in Turkish and you get `**canonical** (asıl s
 
 ## Install
 
-Copy the folder into your Claude Code skills directory:
+Inside Claude Code:
 
-```bash
-git clone https://github.com/emreg-git/term-sharpener ~/.claude/skills/term-sharpener
+```
+/plugin install term-sharpener --marketplace emreg-git/term-sharpener
 ```
 
-Claude picks it up when your request is vague, or when you ask it to "sharpen this prompt" or "use the right terms".
+Or from a terminal:
+
+```bash
+claude plugin marketplace add emreg-git/term-sharpener
+claude plugin install term-sharpener@term-sharpener
+```
+
+Claude picks it up when your request is vague, or when you ask it to "sharpen this prompt" or "use the right terms". You can also call it directly with `/term-sharpener:term-sharpener`.
+
+### Your own glossary
+
+Put your own terms in `~/.claude/term-sharpener/glossary.md`, in the same line format. The skill reads that file first, so it uses the words you already know. The file can also just name the path of a glossary you keep somewhere else.
 
 ## Glossaries
 
 | File | Field |
 |---|---|
-| `glossaries/seo.md` | search, Search Console metrics, local SEO, AI answers |
-| `glossaries/ui.md` | layout, spacing, type, accessibility, generic-looking design |
-| `glossaries/video-camera.md` | shots, light, editing, color and post |
-| `glossaries/3d.md` | materials, UVs, rigging, rendering, character design |
-| `glossaries/automation.md` | triggers, retries, limits, approvals |
-| `glossaries/marketing.md` | conversion, niches, offers, partnerships |
+All in `skills/term-sharpener/glossaries/`:
 
-Each file starts with a **Symptom → terms** table (what people say, and the terms that might be behind it), followed by the terms, one per line:
+| File | Field |
+|---|---|
+| `seo.md` | search, Search Console metrics, local SEO, AI answers |
+| `ui.md` | layout, spacing, type, accessibility, generic-looking design |
+| `video-camera.md` | shots, light, editing, color and post |
+| `3d.md` | materials, UVs, rigging, rendering, character design |
+| `automation.md` | triggers, retries, limits, approvals |
+| `marketing.md` | conversion, niches, offers, partnerships |
+| `audio.md` | voice-over, podcast, music under video |
+| `writing.md` | copy, prose, newsletters |
+| `data.md` | analytics, spreadsheets, tests |
+| `photography.md` | exposure, light, composition |
+
+Each file starts with a **Symptom → terms** table (what people say, and the terms that might be behind it), followed by the terms, one per line. Every term has an English gloss and a Turkish one, so Turkish answers use the same wording every time:
 
 ```
-- **term** · short gloss · symptom it fixes
+- **term** · English gloss · tr: Turkish gloss · symptom it fixes
 ```
 
 Add your own lines, or a new file for a new field. The glossaries grew out of real projects: every term in them was needed at least once to get a job done right.
+
+## Does it work?
+
+`evals/` holds 26 vague requests in English and Turkish across all ten fields. Each case says whether the right reply is a set of options or a direct prompt, and which terms it should contain. `evals/run.py` sends every case through `claude -p` twice: once with this plugin loaded and once without, both asked to "sharpen this request into a prompt". `evals/grade.py` scores the replies with plain string checks, no model judging.
+
+First run (Claude Sonnet, 18 Dec 2026):
+
+| | Passed | Right reply type | Expected terms present |
+|---|---|---|---|
+| With term-sharpener | **22 / 26** | 22 / 26 | 96% |
+| Without | 8 / 26 | 10 / 26 | 81% |
+
+Without the skill, Claude mostly asks clarifying questions, even when the cause is clear. With it, it asks when the request really could mean different things and otherwise writes the prompt. Of the four cases the skill failed, three were requests where it offered options and the case expected a prompt (a photo turning out orange, a newsletter intro nobody reads past, a face in front of a window). Asking is defensible there. The fourth is a real miss: "which of two headlines is better?" got marketing terms but not **A/B test**.
+
+Run it yourself:
+
+```bash
+cd evals
+python test_grade.py          # grader self-test, no model calls
+python run.py --model sonnet  # about 50 claude -p calls
+```
+
+Add your own cases with `--cases my-cases.jsonl`; keep private ones outside the repo.
 
 ## License
 

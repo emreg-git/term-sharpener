@@ -1,0 +1,10 @@
+{
+  "name": "term-sharpener",
+  "version": "0.2.0",
+  "description": "Turns a vague request into a prompt written in the field's own terms (SEO, UI, video, 3D, automation, marketing, audio, writing, data, photography), with a short gloss for each term.",
+  "author": { "name": "emreg-git", "url": "https://github.com/emreg-git" },
+  "homepage": "https://github.com/emreg-git/term-sharpener",
+  "repository": "https://github.com/emreg-git/term-sharpener",
+  "license": "MIT",
+  "keywords": ["prompt-engineering", "glossary", "skill", "jargon"]
+}

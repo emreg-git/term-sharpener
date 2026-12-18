@@ -1,0 +1,26 @@
+{"id": "seo-not-on-google", "lang": "en", "request": "Our site doesn't show up on Google.", "expect": "options", "terms": [["indexing", "indexed"], ["canonical"], ["cannibalization", "cannibalisation"]]}
+{"id": "seo-no-clicks-tr", "lang": "tr", "request": "Sayfamız Google'da görünüyor ama kimse tıklamıyor.", "expect": "prompt", "terms": [["CTR", "click-through"], ["impressions", "gösterim"], ["title tag", "meta description"]]}
+{"id": "seo-local", "lang": "en", "request": "Local customers can't find my bakery online.", "expect": "prompt", "terms": [["Google Business Profile"], ["NAP"], ["citation", "listing"]]}
+{"id": "ui-cramped-tr", "lang": "tr", "request": "Sayfadaki yazılar çok sıkışık duruyor.", "expect": "options", "terms": [["line-height", "line height"], ["padding"], ["spacing"]]}
+{"id": "ui-hard-to-tap", "lang": "en", "request": "Buttons are hard to tap on my phone.", "expect": "prompt", "terms": [["hit area", "touch target", "tap target"]]}
+{"id": "ui-ai-look", "lang": "en", "request": "Make my landing page look less AI-generated.", "expect": "options", "terms": [["template"], ["palette", "gradient"], ["grid", "card", "boxed"]]}
+{"id": "video-cinematic-tr", "lang": "tr", "request": "Videom daha sinematik olsun.", "expect": "options", "terms": [["low-key", "golden hour", "lighting"], ["depth of field", "aspect ratio"], ["color grade", "grade", "film grain"]]}
+{"id": "video-colors-mismatch", "lang": "en", "request": "The colors look different in every shot of my video.", "expect": "prompt", "terms": [["shot matching", "match"], ["color grade", "grade", "LUT"]]}
+{"id": "video-tiktok-text", "lang": "en", "request": "My captions get covered by the buttons on TikTok.", "expect": "prompt", "terms": [["safe zone", "safe area"]]}
+{"id": "3d-fake-tr", "lang": "tr", "request": "3D sahnem çok yapay ve temiz duruyor.", "expect": "options", "terms": [["PBR", "roughness", "edge wear", "grime"], ["set dressing"], ["contact shadow", "ambient occlusion"]]}
+{"id": "3d-floating", "lang": "en", "request": "The objects in my render look like they're floating.", "expect": "prompt", "terms": [["contact shadow"], ["ambient occlusion"]]}
+{"id": "3d-texture-slides", "lang": "en", "request": "When my character moves, the cloth pattern slides over it.", "expect": "prompt", "terms": [["texture swimming", "swimming"], ["rest position", "rest pose"]]}
+{"id": "auto-stuck-tr", "lang": "tr", "request": "n8n akışım arada bir takılıp kalıyor.", "expect": "prompt", "terms": [["timeout"], ["retry"], ["error workflow", "error trigger"]]}
+{"id": "auto-duplicates-tr", "lang": "tr", "request": "n8n akışım bazen aynı maili iki kere atıyor.", "expect": "prompt", "terms": [["idempotency", "idempotent"], ["deduplication", "dedupe", "duplicate check"], ["retry", "trigger"]]}
+{"id": "auto-rate-limit", "lang": "en", "request": "My script keeps getting blocked by the API after a few hundred calls.", "expect": "prompt", "terms": [["rate limit"], ["backoff"], ["batching", "batch"]]}
+{"id": "mkt-no-follow-tr", "lang": "tr", "request": "Videolarım izleniyor ama kimse takip etmiyor.", "expect": "prompt", "terms": [["conversion", "dönüşüm"], ["CTA", "call to action"], ["profile visit"]]}
+{"id": "mkt-nobody-buys", "lang": "en", "request": "People like my product but nobody buys it.", "expect": "options", "terms": [["positioning"], ["offer"], ["funnel"]]}
+{"id": "mkt-no-site", "lang": "en", "request": "I want to test my service idea without building a website.", "expect": "prompt", "terms": [["concierge MVP", "MVP"], ["payment link"], ["go/no-go", "threshold", "criterion"]]}
+{"id": "audio-popping-tr", "lang": "tr", "request": "Seslendirmemde patlama ve tıslama var.", "expect": "prompt", "terms": [["plosive", "pop filter"], ["sibilance", "de-esser"]]}
+{"id": "audio-music-loud", "lang": "en", "request": "The background music drowns out my voice.", "expect": "prompt", "terms": [["ducking", "sidechain"], ["LUFS", "loudness", "mix level", "gain"]]}
+{"id": "writing-sounds-ai-tr", "lang": "tr", "request": "Yazdığım metin yapay zekâ yazmış gibi duruyor.", "expect": "options", "terms": [["burstiness", "sentence rhythm", "cümle ritmi", "sentence length"], ["filler", "hedging"], ["voice"]]}
+{"id": "writing-boring-intro", "lang": "en", "request": "Nobody reads past the first paragraph of my newsletter.", "expect": "prompt", "terms": [["hook", "lede", "lead"], ["skimmab", "scannab"]]}
+{"id": "data-avg-misleading", "lang": "en", "request": "One viral video makes my average views look great but it's misleading.", "expect": "prompt", "terms": [["median"], ["outlier"]]}
+{"id": "data-which-better-tr", "lang": "tr", "request": "İki başlıktan hangisinin daha iyi olduğunu nasıl anlarım?", "expect": "prompt", "terms": [["A/B test", "A/B"], ["sample size", "örneklem"], ["significan", "anlamlı"]]}
+{"id": "photo-dark-faces", "lang": "en", "request": "In my product photos the person's face is too dark against the window.", "expect": "prompt", "terms": [["backlight", "backlit", "dynamic range", "exposure"], ["fill light", "reflector", "fill"]]}
+{"id": "photo-warm-tr", "lang": "tr", "request": "Fotoğraflarım hep turuncu çıkıyor.", "expect": "prompt", "terms": [["white balance", "beyaz dengesi"], ["color temperature", "renk sıcaklığı", "kelvin"]]}

@@ -1,0 +1,12 @@
+{
+  "name": "term-sharpener",
+  "description": "Field vocabulary for sharper prompts.",
+  "owner": { "name": "emreg-git" },
+  "plugins": [
+    {
+      "name": "term-sharpener",
+      "source": "./",
+      "description": "Turns a vague request into a prompt written in the field's own terms, with a short gloss for each term."
+    }
+  ]
+}
