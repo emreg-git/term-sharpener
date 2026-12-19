@@ -86,7 +86,7 @@ First run (Claude Sonnet, 18 Dec 2026):
 | With term-sharpener | **22 / 26** | 22 / 26 | 96% |
 | Without | 8 / 26 | 10 / 26 | 81% |
 
-Without the skill, Claude mostly asks clarifying questions, even when the cause is clear. With it, it asks when the request really could mean different things and otherwise writes the prompt. Of the four cases the skill failed, three were requests where it offered options and the case expected a prompt (a photo turning out orange, a newsletter intro nobody reads past, a face in front of a window). Asking is defensible there. The fourth is a real miss: "which of two headlines is better?" got marketing terms but not **A/B test**.
+Without the skill, Claude mostly asks clarifying questions, even when the cause is clear. With it, it asks when the request really could mean different things and otherwise writes the prompt. Of the four cases the skill failed, three were requests where it offered options and the case expected a prompt (a photo turning out orange, a newsletter intro nobody reads past, a face in front of a window). Asking is defensible there. The fourth was a real miss: "which of two headlines is better?" got marketing terms but not **A/B test**. The skill now also reads `data.md` whenever a request asks which version is better or whether a change worked. On a rerun of that case it named A/B test and sample size (2 of 3 expected terms), but it still asked what "better" should mean (clicks or conversions), so the case still fails on mode. The table above is from the original run.
 
 Run it yourself:
 

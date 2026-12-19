@@ -16,6 +16,7 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 | "Price feels too high" | anchor price, tripwire |
 | "Should I disclose this partnership?" | affiliate, disclosure, conflict of interest |
 | "Follow-ups feel random" | follow-up cadence |
+| "Which ad, email or page version works better?" | A/B test, sample size, statistical significance (see `data.md`) |
 
 ## Terms
 

@@ -13,6 +13,7 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 | "It sounds unsure" | hedging, active voice |
 | "People read but don't act" | call to action, benefit vs feature |
 | "Nobody clicks the headline" | headline formula, specificity |
+| "Which of two headlines is better?" | A/B test, sample size (see `data.md`) |
 | "People skim and miss the point" | skimmability, subheading, front-loading |
 | "Lists read awkwardly" | parallelism |
 

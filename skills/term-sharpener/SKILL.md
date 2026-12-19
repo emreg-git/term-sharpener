@@ -10,6 +10,7 @@ People who don't know a field describe the symptom: "it looks cheap", "nobody cl
 ## Steps
 
 1. **Find the field.** Match the request to one or more glossaries in `glossaries/`: `seo.md`, `ui.md`, `video-camera.md`, `3d.md`, `automation.md`, `marketing.md`, `audio.md`, `writing.md`, `data.md`, `photography.md`. If none fit, use your own knowledge of the field and say that no glossary covered it.
+   - **Measurement goes to `data.md` too.** If the request asks which of two versions is better, whether a change worked, or whether a number is real, also read `data.md`, whatever the object is (a headline, a page, an ad, an email). The object picks the first glossary; how to measure it comes from `data.md`.
 2. **Read the glossary.** Start with its "Symptom → terms" table. Take terms from the glossary first. Only add a term from outside it if you are confident it is standard in that field. Glossary lines carry a ready Turkish gloss after `tr:`; use it for Turkish speakers instead of translating the English one.
    - **Personal glossary:** if `~/.claude/term-sharpener/glossary.md` exists, read it too. It may hold the user's own terms, or a path to their main glossary file. Personal terms and glosses come first, because they are the words this user already knows.
 3. **Decide: ask, or diagnose inside the prompt.**
