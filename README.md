@@ -1,5 +1,7 @@
 # term-sharpener
 
+![term-sharpener: a vague ask, sharpened into the terms of ten fields](assets/social-preview.png)
+
 A Claude Code skill that turns a vague request into a prompt written in the vocabulary of its field, and teaches you each term as it goes.
 
 When you don't know a field, you describe the symptom: "it looks cheap", "nobody clicks", "the workflow keeps getting stuck". People who work in that field name the cause: **tiling**, **CTR**, **timeout**. A model that gets the cause-word usually does the right job on the first try. This skill makes that translation for you.
