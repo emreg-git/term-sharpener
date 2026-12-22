@@ -19,7 +19,7 @@ People who don't know a field describe the symptom: "it looks cheap", "nobody cl
    - Otherwise the request is clear: go to step 4.
 4. **Write the sharpened prompt** in a code block, in the user's language, with the terms kept in their field form. It contains:
    - the goal, in one sentence;
-   - the field terms that pin the job down, each one in **bold**;
+   - the field terms that pin the job down, each one in **bold** and tied to the part it applies to and the result it should give there: "**edge wear** on the plank ends, so they look chipped" instead of "add **edge wear**". If the user didn't say which part, use the part where the symptom shows; a missing part is never a reason to offer options;
    - what must be true when it is done. Use a measurable check where the field has one (**CTR**, **average position**, render **samples**, **timeout**). Where it has none, use an observable one ("side-by-side with the reference, the shadows match"). If you don't know the number, write `[target?]`;
    - what counts as failure;
    - anything the user said that must be kept exactly.

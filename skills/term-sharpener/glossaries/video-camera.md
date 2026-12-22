@@ -6,7 +6,7 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 
 | What people say | Terms to consider |
 |---|---|
-| "Make it more cinematic" | light: low-key lighting, golden hour · lens: depth of field, aspect ratio · motion: push-in, shutter angle · color: color grade, film grain |
+| "Make it more cinematic" | light: low-key lighting, golden hour, volumetric lighting · lens: depth of field, aspect ratio · motion: push-in, shutter angle · color: color grade, film grain |
 | "It looks flat" | low-key lighting, warm-cool contrast, practical light, fill light |
 | "The cut feels jumpy" | shot matching, eye-trace cut, 180-degree rule |
 | "It drags" | ASL, trimming heads and tails, cut on action |
@@ -39,6 +39,7 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 ### Light
 - **golden hour** · warm, soft light near sunset · tr: gün batımına yakın sıcak, yumuşak ışık · harsh, cold look
 - **low-key lighting** · mostly dark lighting with deep shadows · tr: çoğu karanlık, derin gölgeli ışık · flat, bright look
+- **volumetric lighting** · light beams visible in mist, dust or smoke · tr: sis, toz ya da dumanda görünen ışık huzmesi · air looks empty, light has no body
 - **practical light** · a visible light source in frame, like a lamp · tr: karede görünen ışık kaynağı, örneğin lamba · light has no motivation
 - **warm-cool contrast** · warm light inside against cool light outside · tr: içeride sıcak, dışarıda soğuk ışık karşıtlığı · flat color
 - **fill light** · a weak light that lifts the shadow side · tr: gölge tarafını hafif aydınlatan dolgu ışığı · shadows too heavy

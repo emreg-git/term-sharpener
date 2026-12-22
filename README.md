@@ -8,10 +8,10 @@ When you don't know a field, you describe the symptom: "it looks cheap", "nobody
 
 ## What it does
 
-1. Works out which field the request belongs to (SEO, UI, video and camera, 3D, automation, marketing).
+1. Works out which field the request belongs to (SEO, UI, video and camera, 3D, automation, marketing, audio, writing, data, photography).
 2. Looks the symptom up in that field's glossary.
 3. If the request could mean different fixes, it offers 2-3 named options and waits for you to pick one.
-4. Writes the sharpened prompt with the terms in **bold**, a measurable "done when" check, and what counts as failure.
+4. Writes the sharpened prompt with the terms in **bold**, each one tied to the part it applies to, plus a measurable "done when" check, and what counts as failure.
 5. Glosses each new term in your own language, so you can use the word yourself next time.
 
 ## Example
@@ -52,8 +52,6 @@ Put your own terms in `~/.claude/term-sharpener/glossary.md`, in the same line f
 
 ## Glossaries
 
-| File | Field |
-|---|---|
 All in `skills/term-sharpener/glossaries/`:
 
 | File | Field |
@@ -75,13 +73,13 @@ Each file starts with a **Symptom → terms** table (what people say, and the te
 - **term** · English gloss · tr: Turkish gloss · symptom it fixes
 ```
 
-Add your own lines, or a new file for a new field. The glossaries grew out of real projects: every term in them was needed at least once to get a job done right.
+Add your own lines, or a new file for a new field. Most terms come from real projects, where one was needed to get a job done right. A few general 3D and lighting terms were added in v0.3 after studying public 3D prompt demos.
 
 ## Does it work?
 
-`evals/` holds 26 vague requests in English and Turkish across all ten fields. Each case says whether the right reply is a set of options or a direct prompt, and which terms it should contain. `evals/run.py` sends every case through `claude -p` twice: once with this plugin loaded and once without, both asked to "sharpen this request into a prompt". `evals/grade.py` scores the replies with plain string checks, no model judging.
+`evals/` holds 28 vague requests in English and Turkish across all ten fields. Each case says whether the right reply is a set of options or a direct prompt, and which terms it should contain. `evals/run.py` sends every case through `claude -p` twice: once with this plugin loaded and once without, both asked to "sharpen this request into a prompt". `evals/grade.py` scores the replies with plain string checks, no model judging.
 
-First run (Claude Sonnet, 18 Dec 2026):
+First run (v0.2, Claude Sonnet, 18 Dec 2026, the 26 cases that existed then):
 
 | | Passed | Right reply type | Expected terms present |
 |---|---|---|---|
