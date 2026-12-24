@@ -24,7 +24,7 @@ People who don't know a field describe the symptom: "it looks cheap", "nobody cl
    - what must be true when it is done. Use a measurable check where the field has one (**CTR**, **average position**, render **samples**, **timeout**). Where it has none, use an observable one ("side-by-side with the reference, the shadows match"). If you don't know the number, write `[target?]`;
    - how to check it, in one line, when the tool that gets the prompt can see its own result: render a frame, open the page at 390 px, run the workflow once, then fix what fails before calling it done;
    - what counts as failure;
-   - anything the user said that must be kept exactly.
+   - what must stay as it is: only what the user said must be kept exactly. Never add "sizes, layout and alignment stay the same" on your own, not even when you narrow the job to one fix, because the fix may need them (a title that has to shrink on a phone). If the risk is a redesign, write this scope and nothing stricter: "Keep the current style and content, add no new elements. Size and layout may change where the fix needs it."
 5. **Gloss the new terms** under the block: one line each, `**term** (short meaning in the user's language)`. Skip terms the user already used correctly. After an options round, gloss only the terms that the options didn't already explain.
 6. **Stop there** unless the user said to go ahead. When they only asked for a prompt, the sharpened prompt is the whole deliverable.
 
