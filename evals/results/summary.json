@@ -9,8 +9,8 @@
     },
     "baseline": {
       "cases": 26,
-      "pass": 8,
-      "mode_ok": 10,
+      "pass": 10,
+      "mode_ok": 12,
       "mean_coverage": 0.81
     }
   },
@@ -41,10 +41,10 @@
     },
     {
       "id": "seo-no-clicks-tr",
-      "mode": "options",
-      "mode_ok": false,
+      "mode": "prompt",
+      "mode_ok": true,
       "coverage": 1.0,
-      "pass": false,
+      "pass": true,
       "arm": "baseline"
     },
     {
@@ -233,10 +233,10 @@
     },
     {
       "id": "auto-duplicates-tr",
-      "mode": "options",
-      "mode_ok": false,
+      "mode": "prompt",
+      "mode_ok": true,
       "coverage": 0.67,
-      "pass": false,
+      "pass": true,
       "arm": "baseline"
     },
     {

@@ -16,6 +16,7 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 | "Which version is better?" | A/B test, control group, statistical significance |
 | "The sheet is messy / totals are wrong" | data validation, deduplication, lookup key |
 | "I need a summary by month / category" | pivot table, aggregation |
+| "The chart makes a small difference look huge" | zero baseline |
 
 ## Terms
 
@@ -48,3 +49,6 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 - **lookup key** · the shared column used to match rows across tables (join key) · tr: tabloları eşleştiren ortak sütun · rows don't match
 - **data validation** · rules that limit what can be typed into a cell · tr: hücreye girilebilecek değeri sınırlayan kural · messy entries
 - **deduplication** · removing repeated rows · tr: tekrar eden satırları silme · inflated totals
+
+### Charts
+- **zero baseline** · starting a bar chart's value axis at zero · tr: sütun grafiğinde değer ekseninin sıfırdan başlaması · small differences look huge

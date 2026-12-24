@@ -73,27 +73,29 @@ Each file starts with a **Symptom → terms** table (what people say, and the te
 - **term** · English gloss · tr: Turkish gloss · symptom it fixes
 ```
 
-Add your own lines, or a new file for a new field. Most terms come from real projects, where one was needed to get a job done right. A few general 3D and lighting terms were added in v0.3 after studying public 3D prompt demos.
+Add your own lines, or a new file for a new field. Most terms come from real projects, where one was needed to get a job done right. Some general terms (3D and lighting in v0.3, interface details in v0.4) were added after studying public demos.
 
 ## Does it work?
 
-`evals/` holds 28 vague requests in English and Turkish across all ten fields. Each case says whether the right reply is a set of options or a direct prompt, and which terms it should contain. `evals/run.py` sends every case through `claude -p` twice: once with this plugin loaded and once without, both asked to "sharpen this request into a prompt". `evals/grade.py` scores the replies with plain string checks, no model judging.
+`evals/` holds 34 vague requests in English and Turkish across all ten fields. Each case says whether the right reply is a set of options or a direct prompt, and which terms it should contain. `evals/run.py` sends every case through `claude -p` twice: once with this plugin loaded and once without, both asked to "sharpen this request into a prompt". `evals/grade.py` scores the replies with plain string checks, no model judging.
 
 First run (v0.2, Claude Sonnet, 18 Dec 2026, the 26 cases that existed then):
 
 | | Passed | Right reply type | Expected terms present |
 |---|---|---|---|
 | With term-sharpener | **22 / 26** | 22 / 26 | 96% |
-| Without | 8 / 26 | 10 / 26 | 81% |
+| Without | 10 / 26 | 12 / 26 | 81% |
 
-Without the skill, Claude mostly asks clarifying questions, even when the cause is clear. With it, it asks when the request really could mean different things and otherwise writes the prompt. Of the four cases the skill failed, three were requests where it offered options and the case expected a prompt (a photo turning out orange, a newsletter intro nobody reads past, a face in front of a window). Asking is defensible there. The fourth was a real miss: "which of two headlines is better?" got marketing terms but not **A/B test**. The skill now also reads `data.md` whenever a request asks which version is better or whether a change worked. On a rerun of that case it named A/B test and sample size (2 of 3 expected terms), but it still asked what "better" should mean (clicks or conversions), so the case still fails on mode. The table above is from the original run.
+Without the skill, Claude mostly asks clarifying questions, even when the cause is clear. With it, it asks when the request really could mean different things and otherwise writes the prompt. Of the four cases the skill failed, three were requests where it offered options and the case expected a prompt (a photo turning out orange, a newsletter intro nobody reads past, a face in front of a window). Asking is defensible there. The fourth was a real miss: "which of two headlines is better?" got marketing terms but not **A/B test**. The skill now also reads `data.md` whenever a request asks which version is better or whether a change worked. On a rerun of that case it named A/B test and sample size (2 of 3 expected terms), but it still asked what "better" should mean (clicks or conversions), so the case still fails on mode. The table above is from the original run, regraded in v0.4: the grader used to count lists inside a prompt as options, which had cost the "without" side two cases (it read 8 / 26 before).
+
+v0.4 against v0.3 (24 Dec 2026, Claude Sonnet, 34 cases, three runs each): 89 / 102 passed against 87 / 102. That is within run-to-run noise, so read it as "no regression", not as a gain. In two of the three runs the replies were also checked for a line on how to verify the result: 16 of 68 with v0.4, none with v0.3.
 
 Run it yourself:
 
 ```bash
 cd evals
 python test_grade.py          # grader self-test, no model calls
-python run.py --model sonnet  # about 50 claude -p calls
+python run.py --model sonnet  # about 70 claude -p calls
 ```
 
 Add your own cases with `--cases my-cases.jsonl`; keep private ones outside the repo.

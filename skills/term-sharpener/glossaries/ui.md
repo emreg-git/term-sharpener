@@ -14,6 +14,14 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 | "I can't tell what matters" | hierarchy |
 | "It breaks on mobile" | breakpoint |
 | "Keyboard users get lost" | focus ring |
+| "The numbers shake while the timer runs" | tabular figures |
+| "The icon looks off-center in its button" | optical centering |
+| "The corners look wrong, one box inside another" | concentric corners |
+| "I can't read the text on the photo" | scrim |
+| "The price and the small text next to it don't line up" | baseline alignment |
+| "I can't tell which price goes with which item" | proximity |
+| "One word is left alone on the last line of the heading" | balanced heading |
+| "In dark mode the popup blends into the page" | surface elevation |
 
 ## Terms
 
@@ -33,6 +41,14 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 - **contact shadow** · the thin dark shadow where an object touches a surface · tr: nesnenin yüzeye değdiği yerdeki ince koyu gölge · objects float
 - **drop shadow** · a soft offset shadow behind an object · tr: nesnenin arkasına düşen yumuşak, kaymış gölge · looks drawn on
 - **stock imagery** · generic licensed photos or illustrations · tr: hazır lisanslı fotoğraf ya da çizim · looks generic
+- **tabular figures** · digits that all take the same width (CSS `tabular-nums`) · tr: her rakamın eşit genişlikte olması · timers and counters shake
+- **optical centering** · centering by eye instead of by exact measure · tr: ölçüyle değil gözle ortalama · play icon looks shifted
+- **concentric corners** · inner corner radius = outer radius minus the gap between them · tr: iç köşe yarıçapının dıştakinden aradaki boşluk kadar küçük olması · nested boxes look mismatched
+- **scrim** · a see-through dark layer between a photo and its text · tr: fotoğrafla yazı arasına konan yarı saydam koyu katman · text unreadable on a photo
+- **baseline alignment** · sitting text of different sizes on the same line · tr: farklı boydaki yazıları aynı alt çizgiye oturtma · price and unit look uneven
+- **proximity** · related things close together, unrelated things apart · tr: ilgili öğeleri yakın, ilgisizleri uzak koyma · unclear what belongs to what
+- **balanced heading** · heading lines broken to similar lengths (CSS `text-wrap: balance`) · tr: başlık satırlarını yakın uzunlukta bölme · one word alone on the last line
+- **surface elevation** · showing height by tone: in dark mode, higher surfaces are lighter · tr: yüksekliği tonla gösterme: koyu modda üstteki yüzey daha açık · popup blends into the page
 
 ## Opinionated: patterns often read as generic or AI-made
 

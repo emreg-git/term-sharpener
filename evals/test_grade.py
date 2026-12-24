@@ -17,6 +17,7 @@ Check the **indexing** status of /pricing.
 def test_mode():
     assert mode(OPTIONS_REPLY) == "options"
     assert mode(PROMPT_REPLY) == "prompt"
+    assert mode("```\nFind the cause:\na) font\nb) container\n```") == "prompt"
     assert mode("just some text") == "other"
     assert mode("a) only one option") == "other"
 

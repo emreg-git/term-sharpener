@@ -16,11 +16,13 @@ People who don't know a field describe the symptom: "it looks cheap", "nobody cl
 3. **Decide: ask, or diagnose inside the prompt.**
    - **Ask** when the possible causes lead to different *goals* and only the user knows which one they mean. Taste and intent are like that: "more cinematic" can mean light, depth or color, and only the user can say which. Group the candidate terms into 2-3 options, one option per distinct fix (terms that fix the same thing go in one option). Name each option with its term(s) and the gloss inline, and say in one line what would be true if it is that one. Mark the option you would check first and why. Then stop and wait.
    - **Diagnose inside the prompt** when the causes differ but the goal is the same and the cause can be found by inspection. "The workflow sends some emails twice" is one example: the goal is always "exactly once", and the run history shows whether it is a **retry** or a double **trigger**. Make finding the cause the prompt's first step.
+   - **Follow up** when the user comes back with what is still wrong ("better, but the fire still looks like plastic"). Don't rewrite the whole prompt. Write a short one with the one or two terms that fix the leftover symptom, the part they apply to, and a line saying everything else stays as it is.
    - Otherwise the request is clear: go to step 4.
 4. **Write the sharpened prompt** in a code block, in the user's language, with the terms kept in their field form. It contains:
    - the goal, in one sentence;
    - the field terms that pin the job down, each one in **bold** and tied to the part it applies to and the result it should give there: "**edge wear** on the plank ends, so they look chipped" instead of "add **edge wear**". If the user didn't say which part, use the part where the symptom shows; a missing part is never a reason to offer options;
    - what must be true when it is done. Use a measurable check where the field has one (**CTR**, **average position**, render **samples**, **timeout**). Where it has none, use an observable one ("side-by-side with the reference, the shadows match"). If you don't know the number, write `[target?]`;
+   - how to check it, in one line, when the tool that gets the prompt can see its own result: render a frame, open the page at 390 px, run the workflow once, then fix what fails before calling it done;
    - what counts as failure;
    - anything the user said that must be kept exactly.
 5. **Gloss the new terms** under the block: one line each, `**term** (short meaning in the user's language)`. Skip terms the user already used correctly. After an options round, gloss only the terms that the options didn't already explain.
