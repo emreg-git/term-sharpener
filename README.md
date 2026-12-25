@@ -90,6 +90,8 @@ Without the skill, Claude mostly asks clarifying questions, even when the cause 
 
 v0.4 against v0.3 (24 Dec 2026, Claude Sonnet, 34 cases, three runs each): 89 / 102 passed against 87 / 102. That is within run-to-run noise, so read it as "no regression", not as a gain. In two of the three runs the replies were also checked for a line on how to verify the result: 16 of 68 with v0.4, none with v0.3.
 
+v0.5 caps a prompt at five bold terms (25 Dec 2026, Claude Sonnet, 34 cases, three runs each, v0.4.1 and v0.5 side by side). Prompts with more than five terms went from 24 of 68 to 0 of 72, and the expected terms were still there (98% both times). Passes were 81 / 102 against 86 / 102 for v0.4.1. The 11 cases that differed were run six more times per version, and there v0.5 passed 37 / 66 against 32 / 66, so read it as noise: no regression, no gain in passes. Whether a shorter prompt gets a better result was not measured.
+
 Run it yourself:
 
 ```bash

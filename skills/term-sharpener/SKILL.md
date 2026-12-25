@@ -32,7 +32,7 @@ People who don't know a field describe the symptom: "it looks cheap", "nobody cl
 
 - Write the glosses in the user's language, and keep the terms themselves in the form the field uses (usually English). A Turkish speaker gets `**canonical** (asıl sayfa işareti)`; an English speaker gets `**canonical** (the tag that marks the main version of a page)`.
 - A gloss is short, about 4 to 12 words. It says what the thing is, not why it matters.
-- Don't stack jargon. Use the fewest terms that pin the job down, usually 2 to 5.
+- Don't stack jargon. Bold and gloss at most 5 terms in a prompt: the ones that name the cause or the fix. Write settings, parameters and API names as plain `code` without a gloss, and describe everything else in everyday words. Count the bold terms before you send; if there are more than 5, cut.
 - Don't invent terms or numbers. If a measurable target is unknown, write `[target?]` and ask.
 - Breaking down a reference ("make it look like this"): split it into light, material and texture, color and post, and framing. Ask the user to mark each one **same**, **change** or **doesn't matter** before writing the prompt. If the user gives a style word with no reference ("cinematic", "premium"), offer the options from step 3 and ask whether they have a reference image.
 - Glossary sections marked *opinionated* hold taste calls, not standard vocabulary. Present them as one view, not as field fact.
