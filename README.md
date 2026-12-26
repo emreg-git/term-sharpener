@@ -12,7 +12,8 @@ When you don't know a field, you describe the symptom: "it looks cheap", "nobody
 2. Looks the symptom up in that field's glossary.
 3. If the request could mean different fixes, it offers 2-3 named options and waits for you to pick one.
 4. Writes the sharpened prompt with the terms in **bold**, each one tied to the part it applies to, plus a measurable "done when" check, and what counts as failure.
-5. Glosses each new term in your own language, so you can use the word yourself next time.
+5. If you ask for a whole 3D scene to be improved, splits the prompt into ordered stages (shape, surface, plants, light, water, air), each with a screenshot check before the next one starts.
+6. Glosses each new term in your own language, so you can use the word yourself next time.
 
 ## Example
 
@@ -77,7 +78,7 @@ Add your own lines, or a new file for a new field. Most terms come from real pro
 
 ## Does it work?
 
-`evals/` holds 34 vague requests in English and Turkish across all ten fields. Each case says whether the right reply is a set of options or a direct prompt, and which terms it should contain. `evals/run.py` sends every case through `claude -p` twice: once with this plugin loaded and once without, both asked to "sharpen this request into a prompt". `evals/grade.py` scores the replies with plain string checks, no model judging.
+`evals/` holds 35 vague requests in English and Turkish across all ten fields. Each case says whether the right reply is a set of options or a direct prompt, and which terms it should contain. `evals/run.py` sends every case through `claude -p` twice: once with this plugin loaded and once without, both asked to "sharpen this request into a prompt". `evals/grade.py` scores the replies with plain string checks, no model judging.
 
 First run (v0.2, Claude Sonnet, 18 Dec 2026, the 26 cases that existed then):
 
@@ -91,6 +92,10 @@ Without the skill, Claude mostly asks clarifying questions, even when the cause 
 v0.4 against v0.3 (24 Dec 2026, Claude Sonnet, 34 cases, three runs each): 89 / 102 passed against 87 / 102. That is within run-to-run noise, so read it as "no regression", not as a gain. In two of the three runs the replies were also checked for a line on how to verify the result: 16 of 68 with v0.4, none with v0.3.
 
 v0.5 caps a prompt at five bold terms (25 Dec 2026, Claude Sonnet, 34 cases, three runs each, v0.4.1 and v0.5 side by side). Prompts with more than five terms went from 24 of 68 to 0 of 72, and the expected terms were still there (98% both times). Passes were 81 / 102 against 86 / 102 for v0.4.1. The 11 cases that differed were run six more times per version, and there v0.5 passed 37 / 66 against 32 / 66, so read it as noise: no regression, no gain in passes. Whether a shorter prompt gets a better result was not measured.
+
+v0.6 stages the prompt when the request covers a whole 3D scene. To test the idea, one mountain lake request was turned into three one-shot prompts and three staged ones, and Claude Sonnet built a three.js scene from each. The author ranked the opening frames without knowing which was which. The staged scenes came 1st, 2nd and 4th of six. That is weak evidence: one request, three scenes per side, still frames only, and a second blind ranking, made by Claude, went the other way. The staged builds also took about 70% longer and used about 45% more. The rule's wording was tightened after that test, and scenes were not rebuilt with the final version.
+
+The evals (25 Dec 2026, Claude Sonnet, three runs each, v0.5 and v0.6 side by side) show no regression: 88 / 102 passed against 78 / 102 on the 34 older cases. The rule should not affect most of those cases, so don't read the difference as a gain. The new whole-scene case came back staged in 3 of 3 runs with v0.6 and in none with v0.5. All these runs could read the author's personal glossary, so your results may differ.
 
 Run it yourself:
 
