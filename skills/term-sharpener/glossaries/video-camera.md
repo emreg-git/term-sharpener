@@ -15,11 +15,15 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 | "Make it look like this reference" | look-dev, then split into light / material / color / framing |
 | "Text gets covered on TikTok/Reels" | safe zone |
 | "The mouth doesn't match the voice" | lip sync, viseme |
+| "I don't know what to show while the voice talks" | staging, sync point, planting, insert |
+| "It's not clear where we are" | establishing shot, wide shot |
 
 ## Terms
 
 ### Shots and camera
 - **wide shot** · a shot that shows the whole space · tr: mekânın tamamını gösteren geniş çekim · no sense of place
+- **establishing shot** · a wide opening shot that tells viewers where the scene is · tr: sahnenin nerede geçtiğini tanıtan geniş plan · viewers don't know where they are
+- **staging** · where people and objects stand, so the eye goes to the right place · tr: kişi ve nesnelerin, göz doğru yere gidecek şekilde yerleşimi · the eye doesn't know where to look
 - **push-in** · the camera slowly moves closer · tr: kameranın yavaşça yaklaşması · static, no tension
 - **tracking shot** · the camera moves alongside the subject · tr: kameranın özneyle birlikte ilerlemesi · static movement
 - **insert** · a short close-up of a hand or object · tr: el ya da nesnenin kısa yakın planı · detail not readable
@@ -30,6 +34,7 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 - **three-quarter view** · half-side view where both eyes show · tr: iki gözün de göründüğü yarım yan görünüş · face reads flat
 - **focal length** · how wide or narrow the lens sees · tr: odak uzaklığı: lensin ne kadar geniş gördüğü · distorted faces, wrong feel
 - **depth of field** · how much of the scene is in focus, front to back · tr: alan derinliği: önden arkaya net kalan bölge · everything looks equally sharp
+- **rack focus** · focus moves from one subject to another within a shot · tr: aynı planda netliğin bir nesneden ötekine kayması · two things compete for attention
 - **aspect ratio** · frame width to height, such as 2.39:1 widescreen · tr: karenin en-boy oranı · looks like a phone video
 - **shutter angle** · how much motion blur each frame gets; 180° is the film norm · tr: her karedeki hareket bulanıklığı miktarı · motion too crisp or smeared
 - **safe zone** · the area that platform buttons and captions don't cover · tr: platform yazı ve düğmelerinin örtmediği alan · text hidden
@@ -58,9 +63,13 @@ Line format: **term** · English gloss · tr: Turkish gloss · symptom it fixes
 - **reaction shot** · showing the face of someone watching the event · tr: olayı izleyen kişinin yüz planı · no emotional beat
 - **trimming heads and tails** · cutting the dead frames at the start and end of shots · tr: planların baş ve sonundaki boş kareleri kesme · it drags
 - **cut on action** · cutting in the middle of a movement so the cut hides · tr: hareketin ortasında kesme · cuts feel slow or jumpy
+- **time-lapse** · long stretches of time shown in seconds · tr: uzun bir sürenin saniyelere sığdırılması · passing time isn't felt
+- **planting** · showing something early that matters later · tr: sonra işe yarayacak şeyi önceden göstermek · the payoff comes out of nowhere
+- **sync point** · the exact moment a sound or word meets a visual change · tr: sesin ya da sözün görüntüdeki değişimle buluştuğu an · picture and voice feel unrelated
 
 ### Color and post
 - **color grade** · the overall color treatment of the footage · tr: görüntünün genel renk işlemi · looks unfinished
+- **color script** · a plan of the main colors scene by scene · tr: sahne sahne ana renklerin planı · every scene feels the same
 - **LUT** · a preset table that applies a color look · tr: hazır renk görünümü uygulayan tablo · inconsistent color
 - **saturation** · how vivid colors are · tr: doygunluk: rengin canlılığı · too loud or too dull
 - **film grain** · a fine texture of film noise · tr: film greni: ince film dokusu · looks too digital
