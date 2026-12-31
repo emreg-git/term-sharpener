@@ -6,6 +6,14 @@ A Claude Code skill that turns a vague request into a prompt written in the voca
 
 When you don't know a field, you describe the symptom: "it looks cheap", "nobody clicks", "the workflow keeps getting stuck". People who work in that field name the cause: **tiling**, **CTR**, **timeout**. A model that gets the cause-word usually does the right job on the first try. This skill makes that translation for you.
 
+## What a term changes
+
+[![A toy-like beach house turns into a realistic one at sunrise, one term at a time](assets/demo.webp)](assets/demo.mp4)
+
+The same Blender scene with seven terms from the glossaries added one after another, from PBR material to golden hour. The clip above is sped up and silent; [the 43-second version has sound](assets/demo.mp4). It shows what the words mean. It isn't output from the skill.
+
+<sub>Waves: ["Atlantic Ocean Waves"](https://freesound.org/s/197714/) by tim.kahn, freesound.org/s/197714, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited. Grass: felix.blume (CC0). Gulls: U.S. Fish and Wildlife Service (public domain).</sub>
+
 ## What it does
 
 1. Works out which field the request belongs to (SEO, UI, video and camera, 3D, automation, marketing, audio, writing, data, photography).
@@ -111,4 +119,4 @@ Add your own cases with `--cases my-cases.jsonl`; keep private ones outside the 
 
 ## License
 
-MIT
+MIT. The wave recording in `assets/demo.mp4` stays under CC BY 4.0.
