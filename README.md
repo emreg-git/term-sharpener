@@ -8,9 +8,9 @@ When you don't know a field, you describe the symptom: "it looks cheap", "nobody
 
 ## What a term changes
 
-[![A toy-like beach house turns into a realistic one at sunrise, one term at a time](assets/demo.webp)](assets/demo.mp4)
+[![A toy-like beach house turns into a realistic one at sunrise, one term at a time](assets/demo.webp)](https://cdn.jsdelivr.net/gh/emreg-git/term-sharpener@29c01b4/assets/demo.mp4)
 
-The same Blender scene with seven terms from the glossaries added one after another, from PBR material to golden hour. The clip above is sped up and silent; [the 43-second version has sound](assets/demo.mp4). It shows what the words mean. It isn't output from the skill.
+The same Blender scene with seven terms from the glossaries added one after another, from PBR material to golden hour. The clip above is sped up and silent; [the 43-second version has sound](https://cdn.jsdelivr.net/gh/emreg-git/term-sharpener@29c01b4/assets/demo.mp4). It shows what the words mean. It isn't output from the skill.
 
 <sub>Waves: ["Atlantic Ocean Waves"](https://freesound.org/s/197714/) by tim.kahn, freesound.org/s/197714, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), edited. Grass: felix.blume (CC0). Gulls: U.S. Fish and Wildlife Service (public domain).</sub>
 
